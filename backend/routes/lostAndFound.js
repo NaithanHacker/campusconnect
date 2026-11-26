@@ -76,7 +76,7 @@ router.post('/', async (req, res) => {
       return res.status(400).json({ success: false, error: 'Title, category, type, location, and contact are required.' });
     }
 
-    const img = image_url || image || 'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=800&auto=format&fit=crop&q=80';
+    const img = image_url || image || 'https://m.media-amazon.com/images/I/71ImMjKpu2L._AC_UF1000,1000_QL80_.jpg';
 
     if (isDbConnected()) {
       const insertRes = await query(`
