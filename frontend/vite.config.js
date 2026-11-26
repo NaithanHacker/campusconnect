@@ -7,7 +7,7 @@ export default defineConfig({
   envDir: '..',
   server: {
     proxy: {
-      '/api': 'http://localhost:5000',
+      '/api': 'https://campusconnect-q5zk.onrender.com/api',
     },
   },
 })
