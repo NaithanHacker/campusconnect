@@ -7,7 +7,7 @@ export default defineConfig({
   envDir: '..',
   server: {
     proxy: {
-      '/api': 'https://campusconnect-q5zk.onrender.com/api',
+      '/api': 'https://backend-alpha-nine-89.vercel.app/',
     },
   },
 })
